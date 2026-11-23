@@ -1,494 +1,419 @@
 // ==========================================
-// Arquivo: questoes.js
-// Descrição: Contém todas as questões do simulado AZ-900
+// Arquivo: questoes_sc5.js
+// Descrição: Contém todas as questões do simulado SC-900 (Simulado 5)
 // ==========================================
 
 export const questoes = [
   {
+    "tipo": "combobox",
+    "texto": "O Microsoft Sentinel usa o Azure Logic Apps para automatizar e orquestrar respostas a alertas <combobox>",
+    "opcoes": [
+      "Regras analíticas",
+      "Consultas de hunting",
+      "Playbooks",
+      "Workbooks"
+    ],
+    "resposta": 2,
+    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Os Playbooks no Microsoft Sentinel são usados para automatizar e orquestrar respostas a alertas.<br>❌ Regras analíticas são usadas para detectar anomalias, mas não para orquestrar respostas a alertas.<br>❌ Consultas de hunting são usadas para procurar ameaças, mas não para orquestrar respostas.<br>❌ Workbooks são usados para visualizar dados, mas não para automatizar respostas a alertas.",
+    "link": "https://learn.microsoft.com/pt-br/azure/sentinel/automation/create-playbooks?tabs=azure-portal%2Cconsumption"
+  },
+  {
+    "tipo": "simnao",
+    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não. Cada seleção correta vale ponto.",
+    "afirmacoes": [
+      "Tokens de software são um exemplo de autenticação sem senha.",
+      "O Windows Hello é um exemplo de autenticação sem senha.",
+      "Chaves de segurança FIDO2 são um exemplo de autenticação sem senha."
+    ],
+    "respostas": [
+      true,
+      true,
+      true
+    ],
+    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Os tokens de software permitem autenticação sem a necessidade de senha, usando métodos alternativos como biometria ou PIN. ✔️ O Windows Hello também oferece autenticação sem senha, utilizando biometria ou PIN para verificar a identidade do usuário. ✔️ As chaves de segurança FIDO2 são um exemplo de autenticação sem senha, fornecendo uma maneira segura e sem senha de autenticar o usuário.",
+    "link": "https://learn.microsoft.com/pt-br/entra/identity/authentication/concept-authentication-passwordless"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Você está procurando usar as Revisões de Acesso do Microsoft Entra ID. Você pode usar esse serviço para revisar as associações de grupo para usuários?",
+    "opcoes": [
+      "Sim",
+      "Não"
+    ],
+    "resposta": 0,
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Sim, as revisões de acesso do Azure AD podem ser usadas para revisar as associações de grupos e equipes para usuários. Isso ajuda a garantir que apenas os usuários apropriados mantenham acesso a recursos no Azure AD.",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/governance/access-reviews-overview"
+  },
+  {
+    "tipo": "simnao",
+    "texto": "Para cada uma das seguintes declarações, selecione Sim, se a afirmação for verdadeira. Caso contrário, selecione Não.  NOTA: Cada seleção correta vale ponto.",
+    "afirmacoes": [
+      "Os rótulos de confidencialidade podem ser usados para criptografar documentos.",
+      "Os rótulos de confidencialidade podem adicionar cabeçalhos e rodapés aos documentos.",
+      "Os rótulos de confidencialidade podem aplicar marcas d'água a e-mails."
+    ],
+    "respostas": [
+      true,
+      true,
+      true
+    ],
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Afirmação 1: Sim — Os rótulos de sensibilidade podem ser configurados para aplicar criptografia a documentos e e-mails, impedindo acesso não autorizado. ✔️ Afirmação 2: Sim — Esses rótulos podem adicionar cabeçalhos e rodapés em documentos para reforçar a classificação de conteúdo. ✔️ Afirmação 3: Sim — Também é possível aplicar marcas d'água para indicar visualmente a sensibilidade do conteúdo nos documentos e e-mails.",
+    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Você tem uma assinatura do Azure que contém um espaço de trabalho Log Analytics. Você precisa integrar o Microsoft Sentinel. O que você deve fazer primeiro?",
+    "opcoes": [
+      "Criar uma consulta de caça (hunting query).",
+      "Correlacionar alertas em incidentes.",
+      "Conectar aos seus fontes de segurança.",
+      "Criar uma regra de detecção personalizada."
+    ],
+    "resposta": 2,
+    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ O primeiro passo para integrar o Microsoft Sentinel é conectar seus fontes de segurança, para que ele possa começar a coletar dados e gerar alertas. ❌ Criar consultas de caça, correlacionar alertas ou criar regras de detecção são etapas que ocorrem depois de conectar suas fontes de segurança. Essas são ações complementares após o processo inicial de integração.",
+    "link": "https://learn.microsoft.com/pt-br/azure/sentinel/connect-data-sources"
+  },
+  {
+    "tipo": "combobox",
+    "texto": "<combobox> é uma solução de gerenciamento de eventos e informações de segurança nativa da nuvem (SIEM) e resposta automatizada de orquestração de segurança (SOAR) usada para fornecer uma solução única para detecção de alertas, visibilidade de ameaças, busca proativa e resposta a ameaças.",
+    "opcoes": [
+      "Azure Advisor",
+      "Azure Bastion",
+      "Azure Monitor",
+      "Azure Sentinel"
+    ],
+    "resposta": 3,
+    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Azure Sentinel é a resposta correta, pois é a solução SIEM nativa da nuvem da Microsoft, combinando gerenciamento de eventos com resposta automatizada (SOAR). As demais opções não oferecem esse tipo de gerenciamento de segurança e resposta.",
+    "link": "https://docs.microsoft.com/pt-br/azure/sentinel/overview"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Sua empresa está atualmente procurando usar o serviço de Política do Azure. O serviço de Política do Azure pode ser usado para corrigir problemas detectados por meio de suas verificações de conformidade?",
+    "opcoes": [
+      "Sim",
+      "Não"
+    ],
+    "resposta": 0,
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "Algumas das políticas na Política do Azure (Azure Policy) têm uma seção de Correção. Isso pode ser usado para corrigir problemas se os recursos não estiverem em conformidade com a política.",
+    "link": "https://learn.microsoft.com/pt-br/azure/governance/policy/overview"
+  },
+  {
+    "tipo": "combobox",
+    "texto": "<combobox> fornece recomendações de referência e orientação para proteger os serviços do Azure:",
+    "opcoes": [
+      "Azure Application Insights",
+      "Observador de Rede do Azure",
+      "Espaços de trabalho do Log Analytics",
+      "Linhas de base de segurança para o Azure"
+    ],
+    "resposta": 3,
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ As Linhas de base de segurança para o Azure fornecem recomendações com base em padrões e práticas recomendadas para proteger os serviços do Azure. ❌ As demais opções — Azure Application Insights, Observador de Rede do Azure e Espaços de trabalho do Log Analytics — são voltadas para monitoramento e análise, não para definição de diretrizes de segurança.",
+    "link": "https://learn.microsoft.com/pt-br/security/benchmark/azure/baselines/cloud-services-security-baseline"
+  },
+  {
+    "tipo": "dragdrop",
+    "texto": "Correlacione o serviço de rede do Azure com a descrição apropriada, arrastando o item equivalente a opção abaixo:",
+    "itens": [
+      {
+        "label": "Azure Firewall"
+      },
+      {
+        "label": "Azure Bastion"
+      },
+      {
+        "label": "Grupo de Segurança de Rede (NSG)"
+      }
+    ],
+    "grupos": [
+      "Fornece serviços de tradução de endereços de rede (NAT)",
+      "Fornece conectividade de Área de Trabalho Remota sem expor a máquina virtual",
+      "Efetua filtragem de tráfego de entrada e saída em interfaces de rede de uma máquina virtual"
+    ],
+    "respostas": {
+      "Fornece serviços de tradução de endereços de rede (NAT)": [
+        "Azure Firewall"
+      ],
+      "Fornece conectividade de Área de Trabalho Remota sem expor a máquina virtual": [
+        "Azure Bastion"
+      ],
+      "Efetua filtragem de tráfego de entrada e saída em interfaces de rede de uma máquina virtual": [
+        "Grupo de Segurança de Rede (NSG)"
+      ]
+    },
+    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Azure Firewall — NAT e filtragem. ✔️ Azure Bastion — Acesso remoto seguro. ✔️ Grupo de Segurança de Rede (NSG) — Controle de tráfego de rede.",
+    "link": "https://learn.microsoft.com/pt-br/azure/networking/networking-overview"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Em um modelo de identidade híbrido, o que você pode usar para sincronizar identidades entre os Serviços de Domínio do Active Directory (AD DS) e o Microsoft Entra ID?",
+    "opcoes": [
+      "Serviços de Federação do Active Directory (AD FS)",
+      "Azure Sentinel",
+      "Microsoft Entra ID Connect",
+      "Microsoft Entra ID Privileged Identity Management (PIM)"
+    ],
+    "resposta": 2,
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "✔️ O Microsoft Entra ID Connect é a ferramenta usada para sincronizar identidades entre o Active Directory local (AD DS) e o Microsoft Entra ID, permitindo um modelo de identidade híbrido. ❌ Os Serviços de Federação do Active Directory (AD FS) são usados para autenticação federada, não sincronização de identidades. ❌ O Azure Sentinel é uma solução de SIEM e SOAR, voltada para análise e resposta a ameaças, sem relação com sincronização de identidades. ❌ O Privileged Identity Management (PIM) do Microsoft Entra ID gerencia o acesso just-in-time a funções privilegiadas, mas não faz sincronização de identidades.",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/hybrid/whatis-azure-ad-connect"
+  },
+  {
+    "tipo": "simnao",
+    "texto": "Para cada uma das instruções a seguir, selecione Sim se a afirmação for verdadeira. Caso contrário, selecione Não. NOTA: Cada seleção correta vale ponto.",
+    "afirmacoes": [
+      "Grupos de segurança de rede (NSGs) podem negar o tráfego de entrada da Internet.",
+      "Grupos de segurança de rede (NSGs) podem negar o tráfego de saída para a Internet.",
+      "Grupos de segurança de rede (NSGs) podem filtrar o tráfego com base no endereço IP, protocolo e porta."
+    ],
+    "respostas": [
+      true,
+      true,
+      true
+    ],
+    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ NSGs permitem criar regras para negar tráfego de entrada e saída. ✔️ Essas regras podem ser baseadas em IP, protocolo e porta, ajudando no controle de acesso aos recursos do Azure.",
+    "link": "https://learn.microsoft.com/pt-br/azure/virtual-network/network-security-groups-overview"
+  },
+  {
+    "tipo": "unica",
+    "texto": "O que você deve criar para pesquisar e exportar conteúdo preservado em um bloqueio de eDiscovery?",
+    "opcoes": [
+      "Um site do Microsoft SharePoint Online.",
+      "Um caso.",
+      "Uma pasta pública do Microsoft Exchange Online.",
+      "Azure Files."
+    ],
+    "resposta": 1,
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Um caso é necessário para pesquisar e exportar conteúdo preservado no eDiscovery hold. \n❌ O site do Microsoft SharePoint Online, a pasta pública do Exchange e o Azure Files não são usados diretamente para realizar pesquisas ou exportação no eDiscovery.",
+    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/ediscovery-cases"
+  },
+  {
+    "tipo": "simnao",
+    "texto": "Para cada uma das instruções a seguir, selecione Sim se a afirmação for verdadeira. Caso contrário, selecione Não.",
+    "afirmacoes": [
+      "O Windows Hello para Empresas pode usar o aplicativo Microsoft Authenticator como um método de autenticação.",
+      "O Windows Hello para Empresas pode usar um código PIN como método de autenticação.",
+      "As informações de autenticação do Windows Hello para Empresas são sincronizadas em todos os dispositivos registrados por um usuário."
+    ],
+    "respostas": [
+      false,
+      true,
+      false
+    ],
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "❌ Afirmativa 1: Não — O Microsoft Authenticator é utilizado para autenticação multifator, mas não é um método do Windows Hello para Empresas. ✅ Afirmativa 2: Sim — O Windows Hello usa PIN como uma das formas de autenticação forte vinculada ao dispositivo. ❌ Afirmativa 3: Não — As credenciais do Windows Hello não são sincronizadas entre dispositivos, pois são vinculadas ao próprio dispositivo.",
+    "link": "https://learn.microsoft.com/pt-br/windows/security/identity-protection/hello-for-business/hello-overview"
+  },
+  {
     "tipo": "multipla",
-    "texto": "Quais três formas de verificação podem ser usadas com a autenticação multifatorial do Microsoft Entra ID (MFA)? Cada resposta correta apresenta uma solução completa.",
+    "texto": "Quais duas ações você pode realizar usando o Azure Key Vault? Cada resposta correta apresenta uma solução completa.",
     "opcoes": [
-      "Questões de segurança",
-      "O aplicativo Microsoft Authenticator",
-      "Mensagens SMS",
-      "Cartão inteligente",
-      "Windows Hello for Business"
+      "Armazenar segredos.",
+      "Armazenar modelos do Azure Resource Manager (ARM).",
+      "Implementar grupos de segurança de rede (NSGs).",
+      "Implementar proteção contra DDoS do Azure.",
+      "Armazenar chaves."
     ],
-    "respostas": [1, 2, 4],
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O aplicativo Microsoft Authenticator é um método popular para autenticação multifatorial. ✔️ As mensagens SMS são frequentemente usadas como uma segunda camada de verificação. ✔️ O Windows Hello for Business é uma opção de verificação biométrica que também pode ser usada como parte da MFA.",
-    "link": "https://learn.microsoft.com/pt-br/entra/identity/authentication/concept-mfa-howitworks"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
-    "afirmacoes": [
-      "Um endereço de e-mail externo pode ser usado para autenticar a redefinição de senha de autoatendimento (SSPR).",
-      "Uma notificação para o aplicativo Microsoft Authenticator pode ser usada para autenticar a redefinição de senha de autoatendimento (SSPR).",
-      "Para realizar a redefinição de senha de autoatendimento (SSPR), um usuário já deve estar conectado e autenticado no Microsoft Entra ID."
+    "respostas": [
+      0,
+      4
     ],
-    "respostas": [false, true, false],
-    "dominio": "Descrever os conceitos de segurança, conformidade e identidade",
-    "simulado": "sc-5",
-    "explicacao": "❌ Um endereço de e-mail externo não pode ser usado para autenticar a redefinição de senha de autoatendimento (SSPR). Apenas métodos configurados no Microsoft Entra ID, como o número de telefone ou o aplicativo Microsoft Authenticator, são aceitos para autenticação. ✔️ O aplicativo Microsoft Authenticator pode ser usado para autenticar a redefinição de senha. ❌ Para realizar a redefinição de senha de autoatendimento (SSPR), o usuário não precisa estar conectado ao Microsoft Entra ID, mas deve ter a autenticação configurada.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/authentication/tutorial-enable-sspr"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não. Cada seleção correta vale ponto.",
-    "afirmacoes": [
-      "O Azure DDoS Protection Standard protege contra ataques man-in-the-middle (MITM).",
-      "O Azure DDoS Protection Standard é habilitado por padrão em uma assinatura do Azure.",
-      "O Azure DDoS Protection Standard protege contra ataques de protocolo."
-    ],
-    "respostas": [false, false, true],
     "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
     "simulado": "sc-5",
-    "explicacao": "❌ O Azure DDoS Protection Standard não protege contra ataques man-in-the-middle (MITM). Ele foca na proteção contra ataques de DDoS, não MITM. ❌ O Azure DDoS Protection Standard não é habilitado por padrão. O serviço deve ser ativado manualmente em uma assinatura do Azure. ✔️ O Azure DDoS Protection Standard é eficaz contra ataques de protocolo, como TCP SYN flood e UDP reflection.",
-    "link": "https://learn.microsoft.com/pt-br/azure/ddos-protection/ddos-protection-overview"
+    "explicacao": "✔️ O Azure Key Vault pode armazenar segredos, como senhas, certificados e strings de conexão, além de chaves criptográficas usadas para proteger dados. \n✔️ O Azure Key Vault também é projetado para armazenar chaves criptográficas de forma segura. \n❌ O Key Vault não armazena templates do Azure Resource Manager (ARM) nem implementa grupos de segurança de rede ou proteção contra DDoS.",
+    "link": "https://learn.microsoft.com/pt-br/azure/key-vault/general/overview"
   },
   {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não. Cada seleção correta vale ponto.",
-    "afirmacoes": [
-      "Você pode usar o Microsoft Purview Information Barriers para detectar mensagens que contenham linguagem inadequada.",
-      "Você pode usar o Microsoft Purview Communication Compliance para escanear arquivos armazenados no Microsoft SharePoint Online.",
-      "Você pode usar o Microsoft Purview Communication Compliance para escanear e-mails internos e externos no Microsoft Exchange Online."
+    "tipo": "unica",
+    "texto": "Qual tipo de classificação de dados do Microsoft Purview suporta o uso de expressões regulares?",
+    "opcoes": [
+      "Correspondência exata de dados (EDM)",
+      "Classificador de impressões digitais",
+      "Tipos de informações sensíveis (SITs)",
+      "Classificador treinável"
     ],
-    "respostas": [true, false, true],
+    "resposta": 2,
     "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
     "simulado": "sc-5",
-    "explicacao": "✔️ O Microsoft Purview Information Barriers pode ser usado para detectar mensagens com linguagem inadequada. ❌ O Microsoft Purview Communication Compliance não pode ser usado para escanear arquivos armazenados no Microsoft SharePoint Online. ✔️ O Microsoft Purview Communication Compliance pode escanear e-mails internos e externos no Microsoft Exchange Online.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/"
+    "explicacao": "✔️ Os Tipos de Informações Sensíveis (SITs) do Microsoft Purview suportam o uso de expressões regulares para a classificação de dados. \n❌ A correspondência exata de dados (EDM) é usada para encontrar correspondências exatas de dados, mas não utiliza expressões regulares. \n❌ O classificador de impressões digitais e o classificador treinável não são projetados para usar expressões regulares.",
+    "link": "https://learn.microsoft.com/pt-br/purview/sit-sensitive-information-type-learn-about"
   },
   {
     "tipo": "combobox",
-    "texto": "Single sign-on (SSO) configurado entre múltiplos provedores de identidade é um exemplo de <combobox>",
+    "texto": "<combobox> é o processo de identificar se um usuário conectado pode acessar um recurso específico.",
     "opcoes": [
+      "Autenticação",
+      "Autorização",
       "Federação",
-      "Integração",
-      "Sincronização de hash de senha",
-      "Autenticação pass-through"
+      "Logon único (SSO)"
     ],
-    "resposta": 0,
+    "resposta": 1,
     "dominio": "Descrever os recursos do Microsoft Entra",
     "simulado": "sc-5",
-    "explicacao": "✔️ A federação é o método que permite a autenticação entre diferentes provedores de identidade. ❌ A integração refere-se à conexão de sistemas, mas não necessariamente à autenticação única entre diferentes provedores de identidade. ❌ Sincronização de hash de senha é um método para armazenar senhas, não para autenticação única. ❌ A autenticação pass-through permite que a autenticação ocorra no provedor de identidade original, não diretamente entre os provedores.",
-    "link": "https://learn.microsoft.com/pt-br/entra/identity/hybrid/connect/whatis-fed"
-  },
-  {
-    "tipo": "unica",
-    "texto": "Você planeja mover recursos para a nuvem.\nVocê está avaliando o uso de Infraestrutura como serviço (IaaS), Plataforma como serviço (PaaS) e Software como serviço (SaaS) modelos de nuvem.\nVocê planeja gerenciar apenas os dados, contas de usuário e dispositivos do usuário para um aplicativo baseado na nuvem.\nQual modelo de nuvem você usará?",
-    "opcoes": [
-      "SaaS",
-      "PaaS",
-      "IaaS"
-    ],
-    "resposta": 0,
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O modelo SaaS (Software as a Service) permite que você gerencie apenas dados, contas de usuário e dispositivos, enquanto o provedor de nuvem cuida do resto. ❌ O PaaS (Plataforma como serviço) oferece mais controle sobre as configurações do sistema e desenvolvimento, o que não é necessário neste caso. ❌ O IaaS (Infraestrutura como serviço) oferece controle total sobre os recursos de infraestrutura, o que inclui máquinas virtuais e redes, além de ser mais complexo para o que é exigido na questão.",
-    "link": "https://azure.microsoft.com/pt-br/resources/cloud-computing-dictionary/types-of-cloud-computing"
-  },
-  {
-    "tipo": "combobox",
-    "texto": "Habilitar uma identidade gerenciada atribuída ao sistema cria um principal de serviço que <combobox>",
-    "opcoes": [
-      "Pode ser compartilhado com múltiplos recursos do Azure.",
-      "É gerenciado separadamente do recurso que o utiliza.",
-      "Está atrelado ao ciclo de vida do recurso que o utiliza.",
-      "Deve ser registrado manualmente no Microsoft Entra ID."
-    ],
-    "resposta": 2,
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ A identidade gerenciada atribuída ao sistema está atrelada ao ciclo de vida do recurso que a utiliza, ou seja, quando o recurso for excluído, a identidade será removida automaticamente. ❌ A identidade não pode ser compartilhada com múltiplos recursos nem registrada manualmente. ❌ A gestão da identidade não é separada do recurso que a utiliza, ela segue o ciclo de vida do próprio recurso.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/managed-identities-azure-resources/overview"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
-    "afirmacoes": [
-      "A identidade do dispositivo pode ser armazenada no Microsoft Entra ID.",
-      "Uma identidade gerenciada atribuída ao sistema pode ser usada por múltiplos recursos do Azure.",
-      "Se você excluir um recurso do Azure que tem uma identidade gerenciada atribuída ao usuário, a identidade gerenciada é excluída automaticamente."
-    ],
-    "respostas": [true, false, false],
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ A identidade do dispositivo pode ser armazenada no Microsoft Entra ID para autenticação e controle de acesso. ❌ Uma identidade gerenciada atribuída ao sistema não pode ser usada por múltiplos recursos, ela está atrelada ao recurso que a usa. ❌ Se você excluir um recurso que tem uma identidade gerenciada atribuída ao usuário, a identidade não será excluída automaticamente, pois ela é gerenciada separadamente do recurso.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/managed-identities-azure-resources/overview"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não. Cada seleção correta vale um ponto.",
-    "afirmacoes": [
-      "A identidade do dispositivo pode ser armazenada no Microsoft Entra ID.",
-      "Uma identidade gerenciada atribuída ao sistema pode ser usada por múltiplos recursos do Azure.",
-      "Se você excluir um recurso do Azure que tem uma identidade gerenciada atribuída ao usuário, a identidade gerenciada é excluída automaticamente."
-    ],
-    "respostas": [true, false, false],
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ A identidade do dispositivo pode ser armazenada no Microsoft Entra ID para autenticação e controle de acesso. ❌ Uma identidade gerenciada atribuída ao sistema não pode ser usada por múltiplos recursos, ela está atrelada ao recurso que a usa. ❌ Se você excluir um recurso que tem uma identidade gerenciada atribuída ao usuário, a identidade não será excluída automaticamente, pois ela é gerenciada separadamente do recurso.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/managed-identities-azure-resources/overview"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
-    "afirmacoes": [
-      "Dispositivo pode ter identidade armazenada no Microsoft Entra ID.",
-      "Identidade gerenciada atribuída a um único sistema pode ser usada por vários recursos do Azure.",
-      "Se um recurso do Azure com identidade gerenciada atribuída pelo usuário for excluído, a identidade gerenciada será excluída automaticamente."
-    ],
-    "respostas": [true, false, false],
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ A identidade de dispositivo pode ser armazenada no Microsoft Entra ID. ❌ A identidade gerenciada atribuída a um único sistema não pode ser usada por vários recursos do Azure. ❌ Se você excluir um recurso do Azure com uma identidade gerenciada atribuída pelo usuário, a identidade não será excluída automaticamente; ela precisa ser gerenciada manualmente.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/identity-protection/overview"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.\nNOTA: Cada seleção correta vale ponto.",
-    "afirmacoes": [
-      "A identidade do dispositivo pode ser armazenada no Microsoft Entra ID.",
-      "Uma identidade gerenciada atribuída a um único sistema pode ser usada por vários recursos do Azure.",
-      "Se você excluir um recurso do Azure com identidade gerenciada atribuída ao usuário, a identidade gerenciada será excluída automaticamente."
-    ],
-    "respostas": [true, false, false],
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ A identidade do dispositivo pode ser armazenada no Microsoft Entra ID. ❌ Uma identidade gerenciada atribuída a um único sistema não pode ser compartilhada entre vários recursos do Azure. ❌ Se você excluir um recurso do Azure que tenha uma identidade gerenciada atribuída ao usuário, essa identidade não será automaticamente excluída.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/identity-protection/overview"
-  },
-  {
-    "tipo": "unica",
-    "texto": "Qual pontuação mede o progresso de uma organização na conclusão das ações que ajudam a reduzir os riscos associados à proteção de dados e às normas regulatórias?",
-    "opcoes": [
-      "Pontuação de Adoção (Adoption Score)",
-      "Pontuação de Segurança da Microsoft (Microsoft Secure Score)",
-      "Pontuação de Segurança no Microsoft Defender for Cloud (Secure score in Microsoft Defender for Cloud)",
-      "Pontuação de Conformidade (Compliance score)"
-    ],
-    "resposta": 3,
-    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O Compliance score mede o progresso de uma organização na implementação de ações de conformidade e na redução de riscos relacionados à proteção de dados e à conformidade regulatória. ❌ Adoption Score se concentra na adoção de ferramentas, mas não mede os riscos de conformidade. ❌ Microsoft Secure Score é um indicador de segurança, não diretamente relacionado à conformidade regulatória. ❌ Secure score no Microsoft Defender for Cloud também é voltado para segurança, mas não especificamente para conformidade.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/compliance-score"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.\nNOTA: Cada seleção correta vale ponto.",
-    "afirmacoes": [
-      "GitHub é um provedor de identidade baseado na nuvem.",
-      "A federação fornece single sign-on (SSO) com múltiplos provedores de serviço.",
-      "Um provedor central de identidade gerencia todos os serviços modernos de autenticação, como autenticação, autorização e auditoria."
-    ],
-    "respostas": [false, true, true],
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "❌ O GitHub não é um provedor de identidade baseado na nuvem. ✔️ A federação fornece single sign-on (SSO) com múltiplos provedores de serviço. ✔️ Um provedor central de identidade gerencia todos os serviços modernos de autenticação, como autenticação, autorização e auditoria.",
-    "link": "https://learn.microsoft.com/pt-br/windows-server/identity/ad-fs/deployment/how-to-connect-fed-azure-adfs"
+    "explicacao": "A resposta correta é 'Autorização'. A autorização é o processo de permitir ou negar o acesso a um recurso após a autenticação do usuário. Após um usuário ser autenticado, a autorização verifica se ele tem permissão para acessar um recurso específico.",
+    "link": "https://docs.microsoft.com/pt-br/azure/app-service/overview-authentication-authorization"
   },
   {
     "tipo": "dragdrop",
-    "texto": "Associe os modelos de serviço de nuvem com a responsabilidade do cliente, arrastando até a descrição correta abaixo:",
+    "texto": "Associe os tipos de autenticação multifatorial (MFA) com suas características abaixo:",
     "itens": [
-
-      { "label": "Infraestrutura como serviço (IaaS)" },
-      { "label": "Datacenter local" },
-      { "label": "Software como serviço (SaaS)" },
-      { "label": "Plataforma como serviço (PaaS)" }
-
+      {
+        "label": "Aplicativo de autenticação"
+      },
+      {
+        "label": "Autenticação baseada em SMS"
+      },
+      {
+        "label": "Chave de segurança"
+      },
+      {
+        "label": "Autenticação biométrica"
+      }
     ],
     "grupos": [
-      "Tudo relacionado ao hardware, software, rede e segurança é de responsabilidade do cliente",
-      "O cliente gerencia o sistema operacional, as aplicações, os dados e a segurança. A responsabilidade pela infraestrutura física, rede e hardware é do provedor.",
-      "O cliente gerencia suas aplicações e dados. A responsabilidade pela infraestrutura, rede e sistema operacional é do provedor.",
-      "O cliente gerencia apenas os dados. A responsabilidade pela aplicação, sistema operacional, infraestrutura e segurança é do provedor."
+      "Requer um código enviado via mensagem de texto para o dispositivo do usuário.",
+      "Requer um aplicativo para gerar códigos temporários de autenticação no dispositivo do usuário.",
+      "Requer uma verificação baseada em características físicas, como impressões digitais ou reconhecimento facial.",
+      "Requer um dispositivo físico que gera ou transmite um código único para autenticação."
     ],
     "respostas": {
-      "Tudo relacionado ao hardware, software, rede e segurança é de responsabilidade do cliente": ["Datacenter local"],
-      "O cliente gerencia o sistema operacional, as aplicações, os dados e a segurança. A responsabilidade pela infraestrutura física, rede e hardware é do provedor.": ["Infraestrutura como serviço (IaaS)"],
-      "O cliente gerencia suas aplicações e dados. A responsabilidade pela infraestrutura, rede e sistema operacional é do provedor.": ["Plataforma como serviço (PaaS)"],
-      "O cliente gerencia apenas os dados. A responsabilidade pela aplicação, sistema operacional, infraestrutura e segurança é do provedor.": ["Software como serviço (SaaS)"]
+      "Requer um código enviado via mensagem de texto para o dispositivo do usuário.": [
+        "Autenticação baseada em SMS"
+      ],
+      "Requer um aplicativo para gerar códigos temporários de autenticação no dispositivo do usuário.": [
+        "Aplicativo de autenticação"
+      ],
+      "Requer uma verificação baseada em características físicas, como impressões digitais ou reconhecimento facial.": [
+        "Autenticação biométrica"
+      ],
+      "Requer um dispositivo físico que gera ou transmite um código único para autenticação.": [
+        "Chave de segurança"
+      ]
     },
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "✔️ A autenticação baseada em SMS exige que um código seja enviado via mensagem de texto para o dispositivo do usuário. \n✔️ O aplicativo de autenticação, como o Microsoft Authenticator, gera códigos temporários para a verificação do usuário. \n✔️ A autenticação biométrica usa características físicas do usuário, como impressões digitais ou reconhecimento facial, para garantir a identidade. \n✔️ A chave de segurança é um dispositivo físico que gera ou transmite um código único de autenticação.",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/authentication/multi-factor-authentication"
+  },
+  {
+    "tipo": "combobox",
+    "texto": "No Microsoft Sentinel, você pode automatizar tarefas comuns usando <combobox>",
+    "opcoes": [
+      "Ferramentas de investigação profunda",
+      "Procurando ferramentas de pesquisa e consulta",
+      "Playbooks",
+      "PSastas de trabalho"
+    ],
+    "resposta": 2,
+    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "No Microsoft Sentinel, os playbooks permitem automatizar respostas a incidentes e tarefas rotineiras. Eles são fluxos de trabalho baseados no Azure Logic Apps que podem ser acionados automaticamente por alertas, incidentes ou manualmente.",
+    "link": "https://learn.microsoft.com/pt-br/azure/sentinel/overview"
+  },
+  {
+    "tipo": "simnao",
+    "texto": "Para cada uma das seguintes declarações, selecione Sim, se a afirmação for verdadeira. Caso contrário, selecione Não. NOTA: Cada seleção correta vale  ponto.",
+    "afirmacoes": [
+      "A Proteção de Identidade do Microsoft Entra ID pode adicionar usuários a grupos com base no nível de risco do usuário.",
+      "A Proteção de Identidade do Microsoft Entra ID pode detectar se as credenciais do usuário vazaram para o público.",
+      "A Proteção de Identidade do Microsoft Entra ID pode ser usada para invocar a autenticação multifator com base no nível de risco de um usuário."
+    ],
+    "respostas": [
+      false,
+      true,
+      true
+    ],
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "❌ Afirmativa 1: Não — A Proteção de Identidade não adiciona usuários automaticamente a grupos com base no risco. ✔️ Afirmativa 2: Sim — A Proteção de Identidade pode detectar se as credenciais de um usuário foram vazadas. ✔️ Afirmativa 3: Sim — A autenticação multifator pode ser exigida com base no risco do usuário.",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/identity-protection/overview-identity-protection"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Você planeja implementar uma estratégia de segurança e colocar várias camadas de defesa em uma infraestrutura de rede. Qual metodologia de segurança isso representa?",
+    "opcoes": [
+      "Modelagem de ameaças",
+      "Identidade como o perímetro de segurança",
+      "Defesa em profundidade",
+      "Modelo de responsabilidade compartilhada"
+    ],
+    "resposta": 2,
     "dominio": "Descrever os conceitos de segurança, conformidade e identidade",
     "simulado": "sc-5",
-    "explicacao": "✔️ Datacenter local coloca a maior responsabilidade no cliente, pois ele gerencia toda a infraestrutura e os recursos. ✔️ No modelo IaaS, o cliente gerencia a infraestrutura virtual, mas o provedor cuida da infraestrutura física. ✔️ No modelo PaaS, o provedor gerencia a infraestrutura e a plataforma, enquanto o cliente configura o software. ✔️ No modelo SaaS, o provedor cuida de tudo, desde a infraestrutura até o software, e o cliente usa o serviço sem se preocupar com a gestão.",
-    "link": "https://learn.microsoft.com/pt-br/azure/cloud-adoption-framework/adopt/"
-  },
-  {
-    "tipo": "combobox",
-    "texto": "Você pode atribuir a uma função do Microsoft Entra ID <combobox>",
-    "opcoes": [
-      "Um grupo de gerenciamento",
-      "Um grupo de recursos",
-      "Um principal de segurança",
-      "Uma unidade administrativa"
-    ],
-    "resposta": 2,
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ Um principal de segurança pode ser atribuído a funções no Microsoft Entra ID, permitindo que os usuários ou serviços sejam gerenciados com permissões específicas. ❌ Um grupo de gerenciamento ou grupo de recursos não pode ser atribuído diretamente a funções no Microsoft Entra ID. ❌ A unidade administrativa não é um tipo de objeto atribuído a funções no Microsoft Entra ID.",
-    "link": "https://learn.microsoft.com/pt-br/azure/role-based-access-control/overview"
+    "explicacao": " A defesa em profundidade consiste em usar múltiplas camadas de segurança (como firewalls, autenticação, segmentação de rede, etc. Para proteger os recursos de forma redundante, dificultando a ação de invasores.",
+    "link": "https://learn.microsoft.com/pt-br/azure/architecture/solution-ideas/articles/azure-security-build-first-layer-defense"
   },
   {
     "tipo": "unica",
-    "texto": "Você possui uma assinatura do Azure e precisa implementar a ativação de funções baseada em aprovação e com tempo determinado. O que você deve usar?",
+    "texto": "Sua empresa está planejando fazer uso do Microsoft Entra ID. Todas as versões do Microsoft Entra ID fornecem o mesmo conjunto de recursos?",
     "opcoes": [
-      "Revisões de acesso no Microsoft Entra ID",
-      "Microsoft Entra ID Privileged Identity Management (PIM)",
-      "Microsoft Entra ID Identity Protection",
-      "Acesso condicional no Microsoft Entra ID"
+      "Sim",
+      "Não"
     ],
     "resposta": 1,
     "dominio": "Descrever os recursos do Microsoft Entra",
     "simulado": "sc-5",
-    "explicacao": "✔️ O Microsoft Entra ID Privileged Identity Management (PIM) permite a ativação de funções com aprovação e configurações de tempo determinado, ajudando a gerenciar privilégios de administrador. ❌ Revisões de acesso no Microsoft Entra ID são para revisões periódicas de permissões, mas não lidam com ativação de funções temporárias. ❌ O Microsoft Entra ID Identity Protection gerencia riscos de identidade, mas não se aplica à ativação de funções. ❌ O Acesso condicional no Microsoft Entra ID aplica políticas de segurança baseadas em condições, mas não gerencia a ativação de funções temporárias.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/privileged-identity-management/"
+    "explicacao": "Nem todas as versões do Microsoft Entra ID oferecem o mesmo conjunto de recursos. Por exemplo, a versão gratuita não inclui recursos como redefinição de senha de autoatendimento para usuários da nuvem, gerenciamento de acesso a grupos e contrato de nível de serviço.",
+    "link": "https://learn.microsoft.com/pt-br/entra/fundamentals/compare"
   },
   {
-    "tipo": "unica",
-    "texto": "O que você deve usar no portal do Microsoft 365 Defender para visualizar as tendências de segurança e acompanhar o status de proteção das identidades?",
-    "opcoes": [
-      "Relatórios",
-      "Incidentes",
-      "Hunting",
-      "Secure score"
+    "tipo": "simnao",
+    "texto": "Para cada uma das seguintes declarações, selecione Sim, se a afirmação for verdadeira. Caso contrário, selecione Não.  NOTA: Cada seleção correta vale ponto.",
+    "afirmacoes": [
+      "O Azure Defender pode detectar vulnerabilidades e ameaças para o Armazenamento do Azure.",
+      "O Cloud Security Posture Management (CSPM) está disponível para todas as assinaturas do Azure.",
+      "A Central de Segurança do Azure pode avaliar a segurança das cargas de trabalho implantadas no Azure ou no local."
     ],
-    "resposta": 0,
+    "respostas": [
+      true,
+      true,
+      true
+    ],
     "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
     "simulado": "sc-5",
-    "explicacao": "✔️ Os Relatórios no portal do Microsoft 365 Defender fornecem uma visão das tendências de segurança e ajudam a monitorar o status de proteção das identidades. ❌ Incidentes são relacionados a eventos de segurança e não a tendências. ❌ Hunting é utilizado para investigar possíveis ameaças ativas, mas não para visualizar tendências. ❌ Secure score é usado para avaliar a postura de segurança geral, mas não para visualizar tendências de segurança e status de proteção das identidades.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/security/defender/"
-  },
-  {
-    "tipo": "combobox",
-    "texto": "Selecione a opção que completa corretamente a frase: Fornece recomendações e orientações básicas para proteger os serviços do Azure <combobox>",
-    "opcoes": [
-      "Insights de Aplicações do Azure (Azure Application Insights)",
-      "Monitor de Rede do Azure (Azure Network Watcher)",
-      "Espaços de Trabalho do Log Analytics (Log Analytics workspaces)",
-      "Benchmark de Segurança da Nuvem Microsoft (Microsoft cloud security benchmark)"
-    ],
-    "resposta": 3,
-    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O Microsoft cloud security benchmark fornece recomendações básicas de segurança para proteger serviços do Azure. ❌ Azure Application Insights é voltado para monitoramento de aplicativos. ❌ Azure Network Watcher ajuda na análise de redes, mas não foca diretamente na segurança. ❌ Log Analytics workspaces são utilizados para analisar dados, mas não fornecem orientações sobre segurança.",
-    "link": "https://learn.microsoft.com/pt-br/security/benchmark/azure/overview"
+    "explicacao": "✔️ Afirmativa 1: Sim — O Azure Defender fornece alertas de segurança e proteção avançada contra ameaças para máquinas virtuais, bancos de dados SQL, contêineres, aplicativos web, rede e armazenamento, incluindo o Armazenamento do Azure. ✔️ Afirmativa 2: Sim — O CSPM está disponível gratuitamente para todos os usuários do Azure, oferecendo postura de segurança baseada em políticas. ✔️ Afirmativa 3: Sim — A Central de Segurança do Azure pode avaliar cargas de trabalho tanto no Azure quanto em ambientes locais.",
+    "link": "https://docs.microsoft.com/en-us/azure/security-center/security-center-introduction"
   },
   {
     "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
+    "texto": "Para cada uma das seguintes declarações, selecione Sim, se a afirmação for verdadeira. Caso contrário, selecione Não.  NOTA: Cada seleção correta vale ponto.",
     "afirmacoes": [
-      "O Microsoft Sentinel usa aplicativos de lógica para identificar anomalias em recursos.",
-      "O Microsoft Sentinel usa workbooks para correlacionar alertas em incidentes.",
-      "As ferramentas de pesquisa e consulta de caça do Microsoft Sentinel são baseadas na estrutura MITRE ATT&CK."
+      "Gerenciador de Conformidade rastreia apenas os controles gerenciados pelo cliente.",
+      "Gerenciador de Conformidade fornece modelos predefinidos para a criação de avaliações.",
+      "Gerenciador de Conformidade pode ajudá-lo a avaliar se os dados seguem padrões específicos de proteção de dados."
     ],
-    "respostas": [false, false, true],
-    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "❌ O Microsoft Sentinel utiliza uma combinação de detecção, investigação e resposta automatizada, mas não se baseia exclusivamente em aplicativos de lógica para identificar anomalias. A detecção é realizada através de modelos de análise e de IA. ❌ Workbooks no Microsoft Sentinel são usados para visualização e análise, mas não são responsáveis por correlacionar alertas em incidentes. A correlação é feita por meio de regras de análise e playbooks automatizados. ✔️ As ferramentas de pesquisa e consulta no Microsoft Sentinel são baseadas na framework MITRE ATT&CK, que fornece uma metodologia de detecção de ameaças avançadas e técnicas de ataque utilizadas por adversários.",
-    "link": "https://learn.microsoft.com/pt-br/azure/sentinel/"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
-    "afirmacoes": [
-      "Você pode restringir a comunicação entre usuários no Exchange Online usando Barreiras de Informação.",
-      "Você pode restringir o acesso a um site do SharePoint Online usando Barreiras de Informação.",
-      "Você pode impedir o compartilhamento de um arquivo com outro usuário no Microsoft Teams usando Barreiras de Informação."
+    "respostas": [
+      false,
+      true,
+      true
     ],
-    "respostas": [false, true, true],
     "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
     "simulado": "sc-5",
-    "explicacao": "❌ As Barreiras de Informação no Exchange Online não impedem a comunicação entre todos os usuários, apenas entre usuários de diferentes segmentos ou níveis de segurança. ✔️ No SharePoint Online, é possível restringir o acesso ao conteúdo com Barreiras de Informação, aplicando controle de acesso entre diferentes grupos de usuários. ✔️ No Microsoft Teams, também é possível controlar o compartilhamento de arquivos entre usuários usando Barreiras de Informação, garantindo que informações confidenciais não sejam compartilhadas de maneira inadequada.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/information-barriers?view=o365-worldwide"
-  },
-  {
-    "tipo": "unica",
-    "texto": "Qual portal contém o catálogo de soluções?",
-    "opcoes": [
-      "Portal de conformidade do Microsoft Purview",
-      "Portal do Microsoft 365 Defender",
-      "Centro de administração do Microsoft 365",
-      "Centro de administração de aplicativos do Microsoft 365"
-    ],
-    "resposta": 0,
-    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O portal de conformidade do Microsoft Purview contém o catálogo de soluções, que oferece uma coleção de soluções para proteger dados, gerenciar riscos e conformidade. ❌ O portal do Microsoft 365 Defender está focado em soluções de segurança e proteção contra ameaças, não no catálogo de soluções. ❌ O centro de administração do Microsoft 365 é voltado para a gestão de usuários e serviços no ambiente do Microsoft 365. ❌ O centro de administração de aplicativos do Microsoft 365 é voltado para a configuração e gerenciamento de aplicativos no Microsoft 365.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/microsoft-365-compliance-center?view=o365-worldwide"
-  },
-  {
-    "tipo": "combobox",
-    "texto": "No portal de conformidade do Microsoft Purview, você pode usar para remover recursos do painel de navegação <combobox>",
-    "opcoes": [
-      "Gerenciador de Conformidade",
-      "Personalizar navegação",
-      "Políticas",
-      "Configurações"
-    ],
-    "resposta": 1,
-    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O Personalizar navegação permite remover recursos do painel de navegação no portal de conformidade do Microsoft Purview, proporcionando uma interface personalizada para o usuário. ❌ Gerenciador de Conformidade é utilizado para gerenciar a conformidade de sua organização com políticas e controles. ❌ Políticas refere-se à criação e implementação de políticas de conformidade no portal. ❌ Configurações permite a configuração de opções gerais do portal, mas não remove recursos do painel de navegação.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/microsoft-365-compliance-center?view=o365-worldwide"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
-    "afirmacoes": [
-      "A conformidade de comunicação é configurada usando o centro de administração do Microsoft 365.",
-      "O Microsoft SharePoint Online suporta conformidade de comunicação.",
-      "A conformidade de comunicação pode corrigir problemas de conformidade."
-    ],
-    "respostas": [false, false, true],
-    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "❌ A conformidade de comunicação não é configurada diretamente no centro de administração do Microsoft 365, mas através de políticas de conformidade de comunicação no Microsoft Purview. ❌ O Microsoft SharePoint Online não suporta diretamente a conformidade de comunicação. ✔️ A conformidade de comunicação pode corrigir problemas de conformidade, aplicando políticas para monitorar e auditar comunicações em tempo real.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/communication-compliance"
-  },
-  {
-    "tipo": "combobox",
-    "texto": "Você pode usar grupos dinâmicos no Microsoft Entra ID para automatizar o processo de ciclo de vida de <combobox>",
-    "opcoes": [
-      "Acesso",
-      "Objeto",
-      "Acesso privilegiado"
-    ],
-    "resposta": 0,
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ Grupos dinâmicos no Microsoft Entra ID são usados para automatizar o gerenciamento de acesso com base em atributos específicos de usuário. ❌ Os grupos dinâmicos não são usados para automatizar objetos nem acesso privilegiado, mas sim para a gestão eficiente de usuários e seus acessos.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/users-groups-roles/groups-dynamic-membership"
-  },
-  {
-    "tipo": "unica",
-    "texto": "Quando você habilita a Autenticação Multifatorial (MFA) no Microsoft Entra ID, quantos fatores são necessários para autenticação?",
-    "opcoes": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "resposta": 1,
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ A autenticação multifatorial (MFA) exige dois fatores de autenticação para garantir maior segurança. ❌ Um único fator não é suficiente, pois a MFA visa adicionar uma camada extra de segurança.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/authentication/concept-mfa-howitworks"
-  },
-  {
-    "tipo": "combobox",
-    "texto": "O Microsoft Defender para Nuvem avalia os recursos do Azure para problemas de segurança <combobox>",
-    "opcoes": [
-      "Diariamente",
-      "Continuamente",
-      "A cada 15 minutos",
-      "A cada hora"
-    ],
-    "resposta": 1,
-    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O Microsoft Defender para Nuvem avalia continuamente os recursos do Azure para problemas de segurança, garantindo proteção em tempo real. ❌ Avaliações diárias, a cada 15 minutos ou a cada hora não são suficientes para garantir uma proteção contínua e imediata.",
-    "link": "https://learn.microsoft.com/pt-br/azure/defender-for-cloud/"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não. Cada seleção correta vale ponto.",
-    "afirmacoes": [
-      "As políticas de retenção atribuem as mesmas configurações de retenção a todos os arquivos em uma biblioteca do Microsoft SharePoint Online.",
-      "Os rótulos de retenção podem ser atribuídos a arquivos individuais e mensagens de e-mail.",
-      "Você pode atribuir vários rótulos de retenção a uma mensagem de e-mail ou a um documento."
-    ],
-    "respostas": [true, true, false],
-    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "✔️ As políticas de retenção podem ser configuradas para aplicar configurações de retenção a todos os arquivos em uma biblioteca do SharePoint Online. ✔️ Rótulos de retenção podem ser atribuídos a arquivos e mensagens de e-mail para controle de retenção. ❌ Não é possível atribuir múltiplos rótulos de retenção a um único item de e-mail ou documento.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/retention"
-  },
-  {
-    "tipo": "combobox",
-    "texto": "É utilizado quando os aplicativos da web do Azure precisam usar a mesma identidade <combobox>",
-    "opcoes": [
-      "Um certificado",
-      "Um principal de serviço",
-      "Uma identidade gerenciada atribuída ao sistema",
-      "Uma identidade gerenciada atribuída pelo usuário"
-    ],
-    "resposta": 3,
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ Uma identidade gerenciada atribuída pelo usuário é usada quando os aplicativos da web do Azure precisam compartilhar a mesma identidade. ❌ Um certificado é uma forma de autenticação, mas não garante a mesma identidade para aplicativos. ❌ Um principal de serviço também é utilizado para autenticação, mas não é especificamente destinado a garantir a mesma identidade entre aplicativos. ❌ Uma identidade gerenciada atribuída ao sistema é vinculada ao ciclo de vida de um recurso específico, não sendo reutilizável entre aplicativos.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/managed-identities-azure-resources/overview"
-  },
-  {
-    "tipo": "combobox",
-    "texto": "As políticas de Acesso Condicional são aplicadas a autenticação de primeiro fator <combobox>",
-    "opcoes": [
-      "Depois",
-      "Antes",
-      "Durante",
-      "Em vez de"
-    ],
-    "resposta": 0,
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ As políticas de Acesso Condicional são aplicadas após a autenticação de primeiro fator para garantir que o acesso esteja conforme as condições definidas. ❌ Antes ou durante a autenticação, não se aplica corretamente, pois a autenticação precisa ser validada antes de aplicar as políticas. ❌ 'Em vez de' também está incorreto, pois as políticas não substituem a autenticação de primeiro fator, mas sim agem após essa etapa.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/conditional-access/overview"
-  },
-  {
-    "tipo": "dragdrop",
-    "texto": "Associe os tipos de sinal de Acesso Condicional arrastando até as definições apropriadas:",
-    "itens": [
-      { "label": "Dispositivo" },
-      { "label": "Localização" },
-      { "label": "Risco de entrada" },
-      { "label": "Risco de usuário" }
-    ],
-    "grupos": [
-      "A probabilidade de que uma identidade ou conta esteja comprometida",
-      "A probabilidade de que uma solicitação de autenticação não seja autorizada pelo proprietário da identidade"
-    ],
-    "respostas": {
-      "A probabilidade de que uma identidade ou conta esteja comprometida": ["Risco de usuário"],
-      "A probabilidade de que uma solicitação de autenticação não seja autorizada pelo proprietário da identidade": ["Risco de entrada"]
-    },
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O risco de usuário avalia a probabilidade de que uma identidade ou conta esteja comprometida. ✔️ O risco de entrada avalia a probabilidade de que uma solicitação de autenticação não seja autorizada pelo proprietário da identidade.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/conditional-access/overview"
-  },
-  {
-    "tipo": "unica",
-    "texto": "Qual solução do Microsoft Purview pode ser usada para identificar vazamento de dados?",
-    "opcoes": [
-      "Gestão de risco de insiders (Insider risk management)",
-      "Compliance Manager",
-      "Compliance de comunicação (Communication compliance)",
-      "eDiscovery"
-    ],
-    "resposta": 0,
-    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
-    "simulado": "sc-5",
-    "explicacao": "✔️ A Gestão de risco de insiders é uma solução do Microsoft Purview que pode ser usada para identificar vazamento de dados ao monitorar comportamentos de risco dentro da organização. ❌ O Compliance Manager é uma ferramenta para gerenciar a conformidade, mas não é especificamente voltada para identificar vazamentos de dados. ❌ O Compliance de comunicação é utilizado para monitorar e gerenciar comunicações internas, mas não para vazamentos de dados. ❌ O eDiscovery é utilizado para buscas legais e investigação, mas não para identificar vazamentos de dados.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/insider-risk-management"
-  },
-  {
-    "tipo": "simnao",
-    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
-    "afirmacoes": [
-      "O Acesso Condicional é implementado usando políticas no Microsoft Entra ID.",
-      "Uma política de Acesso Condicional pode bloquear ou permitir conexões do Microsoft Entra ID com base na plataforma específica do dispositivo do usuário.",
-      "Uma política de Acesso Condicional pode ser aplicada a um grupo do Microsoft 365."
-    ],
-    "respostas": [true, true, true],
-    "dominio": "Descrever os recursos do Microsoft Entra",
-    "simulado": "sc-5",
-    "explicacao": "✔️ O Acesso Condicional é implementado com políticas no Microsoft Entra ID para gerenciar o acesso aos recursos da organização. ✔️ A política de Acesso Condicional pode bloquear ou permitir conexões dependendo da plataforma do dispositivo (Windows, iOS, Android, etc.). ✔️ As políticas de Acesso Condicional podem ser aplicadas a grupos do Microsoft 365 para controlar o acesso dos membros do grupo.",
-    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/conditional-access/overview"
+    "explicacao": "❌ Afirmativa 1: Não — O Gerenciador de Conformidade rastreia controles gerenciados pela Microsoft, pelo cliente e também os compartilhados. ✔️ Afirmativa 2: Sim — Ele fornece modelos predefinidos que ajudam na criação de avaliações de conformidade. ✔️ Afirmativa 3: Sim — Ele auxilia na verificação de conformidade com padrões específicos de proteção de dados.",
+    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/compliance-manager?view=o365-worldwide"
   },
   {
     "tipo": "unica",
@@ -506,48 +431,275 @@ export const questoes = [
     "link": "https://learn.microsoft.com/pt-br/azure/defender-for-cloud/concept-cloud-security-posture-management"
   },
   {
-    "tipo": "unica",
-    "texto": "O que você pode usar para proteger contra links maliciosos enviados em mensagens de e-mail, mensagens de chat e canais?",
+    "tipo": "combobox",
+    "texto": "<combobox> fornece capacidades de login único (SSO) através de vários provedores de identidade.",
     "opcoes": [
-      "Microsoft Defender para Aplicativos em Nuvem",
-      "Microsoft Defender para Office 365",
-      "Microsoft Defender para Endpoint",
-      "Microsoft Defender para Identidade"
+      "Um controlador de domínio",
+      "Serviços de domínio do Active Directory (AD DS)",
+      "Gerenciamento de Identidade Privilegiada do Microsoft Entra ID (PIM)",
+      "Federação"
     ],
-    "resposta": 1,
+    "resposta": 3,
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "✔️ A Federação fornece capacidades de SSO entre diferentes provedores de identidade. <br> ❌ Um controlador de domínio e AD DS estão mais relacionados ao gerenciamento de identidades locais, enquanto PIM está mais focado em gerenciar acesso privilegiado.",
+    "link": "https://learn.microsoft.com/pt-br/entra/identity/hybrid/connect/whatis-fed"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Qual das seguintes opções é uma solução de resposta automatizada escalável, nativa da nuvem, de gerenciamento de eventos de informações de segurança e orquestração de segurança?",
+    "opcoes": [
+      "Azure Sentinel",
+      "Azure Security Center",
+      "Microsoft Entra ID",
+      "Azure AD Identity Protection"
+    ],
+    "resposta": 0,
     "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
     "simulado": "sc-5",
-    "explicacao": "✔️ O Microsoft Defender para Office 365 protege contra links maliciosos em e-mails, mensagens de chat e canais, oferecendo proteção contra phishing e outros ataques. ❌ O Microsoft Defender para Aplicativos em Nuvem foca na proteção de aplicativos em nuvem, não especificamente contra links maliciosos em e-mails. ❌ O Microsoft Defender para Endpoint protege dispositivos contra ameaças, mas não é focado na proteção de links em mensagens. ❌ O Microsoft Defender para Identidade foca na proteção de identidades, não em links maliciosos.",
-    "link": "https://learn.microsoft.com/pt-br/office365/servicedescriptions/office-365-advanced-threat-protection-service-description"
+    "explicacao": "O Azure Sentinel é uma solução nativa da nuvem, escalável, usada para orquestração e automação de respostas a eventos de segurança. Ele permite ingerir dados de várias fontes, identificar ameaças e responder a elas com ações automatizadas. Azure Security Center fornece recomendações de segurança, mas não orquestração completa. Microsoft Entra ID é voltado para identidade. Azure AD Identity Protection é usado para proteção baseada em risco e não para orquestração.",
+    "link": "https://learn.microsoft.com/pt-br/azure/sentinel/overview"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Qual das seguintes opções pode ser usada para o seguinte requisito: \"Ser capaz de implantar um conjunto de recursos, grupos de recursos, atribuições de funções a um conjunto de assinaturas.\"",
+    "opcoes": [
+      "Azure Policy",
+      "Azure Blueprints",
+      "Azure AD Identity Protection",
+      "Azure Resource locks"
+    ],
+    "resposta": 1,
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "Você pode usar o Azure Blueprints para implantar um conjunto de artefatos. Esses artefatos podem incluir modelos ARM, grupos de recursos e atribuições de função, permitindo a configuração padronizada de ambientes em várias assinaturas do Azure.",
+    "link": "https://learn.microsoft.com/pt-br/azure/governance/blueprints/overview"
+  },
+  {
+    "tipo": "multipla",
+    "texto": "Quais três formas de verificação podem ser usadas com a autenticação multifatorial do Microsoft Entra ID (MFA)? Cada resposta correta apresenta uma solução completa.",
+    "opcoes": [
+      "Questões de segurança",
+      "O aplicativo Microsoft Authenticator",
+      "Mensagens SMS",
+      "Cartão inteligente",
+      "Windows Hello for Business"
+    ],
+    "respostas": [
+      1,
+      2,
+      4
+    ],
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "✔️ O aplicativo Microsoft Authenticator é um método popular para autenticação multifatorial. ✔️ As mensagens SMS são frequentemente usadas como uma segunda camada de verificação. ✔️ O Windows Hello for Business é uma opção de verificação biométrica que também pode ser usada como parte da MFA.",
+    "link": "https://learn.microsoft.com/pt-br/entra/identity/authentication/concept-mfa-howitworks"
+  },
+  {
+    "tipo": "multipla",
+    "texto": "No Microsoft Cloud Adoption Framework para o Azure, quais duas fases são abordadas antes da fase Ready? Cada resposta correta apresenta uma solução completa.",
+    "opcoes": [
+      "Planejar",
+      "Gerenciar",
+      "Adotar",
+      "Governar",
+      "Definir estratégia"
+    ],
+    "respostas": [
+      0,
+      4
+    ],
+    "dominio": "Descrever os conceitos de segurança, conformidade e identidade",
+    "simulado": "sc-5",
+    "explicacao": "As fases de 'Planejar' e 'Definir estratégia' são abordadas antes da fase 'Ready', ajudando na preparação e planejamento da adoção da nuvem no Microsoft Cloud Adoption Framework.",
+    "link": "https://learn.microsoft.com/pt-br/azure/cloud-adoption-framework/overview"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Qual recurso do Microsoft Entra ID você pode usar para avaliar a associação ao grupo e remover automaticamente os usuários que não exigem mais associação a um grupo?",
+    "opcoes": [
+      "Revisões de acesso",
+      "Identidades gerenciadas",
+      "Políticas de acesso condicional",
+      "Proteção de Identidade do Microsoft Entra ID"
+    ],
+    "resposta": 0,
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "✔️ As revisões de acesso do Microsoft Entra ID permitem que as organizações gerenciem eficientemente as associações de grupos, o acesso a aplicativos corporativos e as atribuições de função, incluindo a remoção automática de acessos desnecessários.",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/governance/access-reviews-overview"
+  },
+  {
+    "tipo": "unica",
+    "texto": "O que você pode usar para provisionar recursos do Azure em várias assinaturas de forma consistente?",
+    "opcoes": [
+      "Azure Defender",
+      "Azure Blueprints",
+      "Azure Sentinel",
+      "Azure Policy"
+    ],
+    "resposta": 1,
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Azure Blueprints permite que você defina um conjunto repetível de recursos do Azure que implementa e adere aos padrões, políticas e requisitos da organização em várias assinaturas de forma consistente.",
+    "link": "https://docs.microsoft.com/pt-br/azure/governance/blueprints/overview"
+  },
+  {
+    "tipo": "simnao",
+    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
+    "afirmacoes": [
+      "Os padrões de segurança exigem uma licença Microsoft Entra ID Premium.",
+      "Os padrões de segurança podem ser ativados para um único usuário do Microsoft Entra ID.",
+      "Quando os padrões de segurança são ativados, todos os administradores devem usar autenticação multifatorial (MFA)."
+    ],
+    "respostas": [
+      false,
+      false,
+      true
+    ],
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "❌ Os padrões de segurança não exigem uma licença Microsoft Entra ID Premium. Eles estão disponíveis com a licença gratuita do Azure AD. ❌ Os padrões de segurança não podem ser habilitados para um único usuário do Microsoft Entra ID. ✔️ Quando os padrões de segurança estão ativados, todos os administradores precisam usar autenticação multifatorial (MFA).",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/security/azure-ad-security-defaults"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Qual recurso do Microsoft Defender for Endpoint fornece a primeira linha de defesa contra ameaças cibernéticas, reduzindo a superfície de ataque?",
+    "opcoes": [
+      "correção automatizada",
+      "investigação automatizada",
+      "busca avançada",
+      "proteção de rede"
+    ],
+    "resposta": 3,
+    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "A proteção de rede é um recurso do Microsoft Defender for Endpoint que ajuda a proteger os dispositivos contra ameaças baseadas em rede, reduzindo a superfície de ataque logo na primeira linha de defesa.",
+    "link": "https://learn.microsoft.com/pt-br/microsoft-365/security/defender-endpoint/network-protection"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Qual pilar de identidade está relacionado ao rastreamento dos recursos acessados por um usuário?",
+    "opcoes": [
+      "Autorização",
+      "Auditoria",
+      "Administração",
+      "Autenticação"
+    ],
+    "resposta": 1,
+    "dominio": "Descrever os conceitos de segurança, conformidade e identidade",
+    "simulado": "sc-5",
+    "explicacao": "✔️ O pilar de Auditoria é responsável por monitorar e registrar os recursos acessados por um usuário, ajudando a identificar acessos não autorizados ou atividades suspeitas. ❌ O pilar de Autorização trata da concessão de permissões, não do monitoramento de acessos. ❌ Administração é relacionado à gestão de identidades, mas não especificamente ao rastreamento de acessos. ❌ Autenticação está associada à verificação da identidade do usuário, não ao rastreamento de seus acessos.",
+    "link": "https://learn.microsoft.com/pt-br/entra/fundamentals/introduction-identity-access-management"
+  },
+  {
+    "tipo": "unica",
+    "texto": "Qual é uma característica de um rótulo de sensibilidade no Microsoft 365?",
+    "opcoes": [
+      "Criptografado",
+      "Restrito a categorias predefinidas",
+      "Persistente"
+    ],
+    "resposta": 2,
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Os rótulos de sensibilidade no Microsoft 365 são persistentes, o que significa que as classificações aplicadas permanecem com o documento ou e-mail, independentemente do seu local ou movimentação. ❌ A criptografia é uma característica que pode ser configurada, mas não é a principal característica de um rótulo de sensibilidade. ❌ Os rótulos de sensibilidade não estão restritos a categorias predefinidas, pois os administradores podem criar suas próprias categorias e políticas.",
+    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels"
   },
   {
     "tipo": "combobox",
-    "texto": "Microsoft Entra Permissions Management é uma solução de <combobox>",
+    "texto": "O gerenciamento de risco interno é configurado a partir do <combobox>",
     "opcoes": [
-      "Gestão de postura de segurança em nuvem (CSPM)",
-      "Gestão de informações e eventos de segurança (SIEM)",
-      "Gestão de infraestrutura de direitos em nuvem (CIEM)",
-      "Detecção e resposta estendidas (XDR)"
+      "Centro de administração do Microsoft 365.",
+      "Centro de conformidade do Microsoft 365.",
+      "Portal do Microsoft 365 Defender.",
+      "Portal do Microsoft Defender para aplicativos na nuvem."
+    ],
+    "resposta": 1,
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ O gerenciamento de risco interno é configurado no Centro de Conformidade do Microsoft 365. ❌ O Centro de administração do Microsoft 365 é utilizado para configurações gerais e administrativas, mas não para o gerenciamento de riscos internos. ❌ O Portal do Microsoft 365 Defender e o Portal do Microsoft Defender para aplicativos na nuvem são voltados para segurança, não para gerenciamento de risco interno.",
+    "link": "https://learn.microsoft.com/pt-br/microsoft-365/compliance/insider-risk-management"
+  },
+  {
+    "tipo": "simnao",
+    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não.",
+    "afirmacoes": [
+      "Os resultados da pesquisa do eDiscovery (Padrão) podem ser exportados.",
+      "O eDiscovery (Padrão) pode ser integrado com gerenciamento de riscos internos.",
+      "O eDiscovery (Padrão) pode ser usado para pesquisar pastas públicas do Microsoft Exchange Online."
+    ],
+    "respostas": [
+      true,
+      false,
+      true
+    ],
+    "dominio": "Descrever os recursos das soluções de conformidade da Microsoft",
+    "simulado": "sc-5",
+    "explicacao": "✔️ O eDiscovery (Padrão) permite a exportação dos resultados de pesquisa, permitindo que dados relevantes sejam extraídos e analisados fora da plataforma para cumprir com os requisitos legais ou de conformidade. ❌ O eDiscovery (Padrão) não oferece integração direta com o gerenciamento de riscos internos, que é uma funcionalidade fornecida por outras ferramentas como o Microsoft Purview Insider Risk Management. ✔️ O eDiscovery (Padrão) oferece a capacidade de pesquisar pastas públicas do Exchange Online, permitindo que os dados corporativos armazenados nas pastas públicas sejam acessados e analisados conforme necessário para investigações legais ou de conformidade.",
+    "link": "https://learn.microsoft.com/pt-br/purview/ediscovery-standard-get-started"
+  },
+  {
+    "tipo": "combobox",
+    "texto": "Quando os usuários tentam acessar uma aplicação ou serviço, <combobox> controla seu nível de acesso.",
+    "opcoes": [
+      "Administração",
+      "Auditoria",
+      "Autenticação",
+      "Autorização"
+    ],
+    "resposta": 3,
+    "dominio": "Descrever os conceitos de segurança, conformidade e identidade",
+    "simulado": "sc-5",
+    "explicacao": "✔️ A autorização é o processo que determina o nível de acesso do usuário a uma aplicação ou serviço após a autenticação ser realizada. <br> ❌ Administração refere-se ao controle e gerenciamento de usuários e serviços. <br> ❌ Auditoria refere-se ao processo de monitoramento e registro das atividades dos usuários. <br> ❌ Autenticação é o processo de verificação da identidade de um usuário.",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/fundamentals/active-directory-whatis"
+  },
+  {
+    "tipo": "unica",
+    "texto": "O que você pode usar para garantir que todos os usuários de um grupo específico precisem usar autenticação multifatorial (MFA) para acessar o Microsoft Entra ID?",
+    "opcoes": [
+      "Azure Policy",
+      "Uma política de conformidade de comunicação",
+      "Uma política de Acesso Condicional",
+      "Uma política de risco de usuário"
     ],
     "resposta": 2,
     "dominio": "Descrever os recursos do Microsoft Entra",
     "simulado": "sc-5",
-    "explicacao": "✔️ O Microsoft Entra Permissions Management é uma solução de Gestão de Infraestrutura de Direitos em Nuvem (CIEM), focada na governança e controle de permissões em ambientes de nuvem. ❌ O CSPM foca na postura de segurança em nuvem, não em gestão de permissões. ❌ O SIEM lida com coleta e análise de dados de segurança, enquanto o XDR foca em detectar e responder a ameaças avançadas.",
-    "link": "https://learn.microsoft.com/pt-br/entra/permissions-management/"
+    "explicacao": "✔️ A política de Acesso Condicional no Microsoft Entra ID pode ser configurada para exigir MFA para os membros de um grupo específico. ❌ O Azure Policy é utilizado para gerenciar recursos, mas não configura MFA diretamente. ❌ A política de conformidade de comunicação gerencia a conformidade de e-mails e mensagens, não a autenticação. ❌ A política de risco de usuário é usada para gerenciar riscos, mas não configura MFA diretamente.",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/conditional-access/overview"
   },
   {
-    "tipo": "unica",
-    "texto": "Qual serviço inclui o Microsoft Secure Score para dispositivos?",
+    "tipo": "combobox",
+    "texto": "<combobox> permite a colaboração com parceiros de negócios de organizações externas como fornecedores, parceiros e vendedores. Os usuários externos aparecem como usuários convidados no diretório.",
     "opcoes": [
-      "Microsoft Defender for IoT",
-      "Microsoft Defender for Endpoint",
-      "Microsoft Defender for Identity",
-      "Microsoft Defender for Office 365"
+      "Serviços de Domínio Active Directory (AD DS)",
+      "Confianças de florestas do Microsoft Entra ID",
+      "Microsoft Entra ID business-to-business (B2B)",
+      "Microsoft Entra ID business-to-consumer B2C (Azure AD B2C)"
     ],
-    "resposta": 1,
-    "dominio": "Descrever os recursos das soluções de segurança da Microsoft",
+    "resposta": 2,
+    "dominio": "Descrever os recursos do Microsoft Entra",
     "simulado": "sc-5",
-    "explicacao": "✔️ O Microsoft Defender for Endpoint inclui o Microsoft Secure Score para dispositivos, ajudando a avaliar a segurança e a postura de dispositivos conectados. ❌ O Microsoft Defender for IoT é voltado para dispositivos IoT, não para dispositivos tradicionais. ❌ O Microsoft Defender for Identity se concentra em proteger identidades, não dispositivos. ❌ O Microsoft Defender for Office 365 protege serviços de e-mail, não dispositivos.",
-    "link": "https://learn.microsoft.com/pt-br/microsoft-365/security/defender-endpoint/"
+    "explicacao": "O Azure Microsoft Entra ID business-to-business (B2B) permite a colaboração com parceiros de negócios de organizações externas como fornecedores, parceiros e vendedores. Os usuários externos aparecem como usuários convidados no diretório.",
+    "link": "https://docs.microsoft.com/pt-br/azure/active-directory/external-identities/what-is-b2b"
+  },
+  {
+    "tipo": "simnao",
+    "texto": "Para cada uma das afirmações a seguir, selecione Sim se a declaração for verdadeira. Caso contrário, selecione Não. Cada seleção correta vale ponto.",
+    "afirmacoes": [
+      "Você pode criar uma identidade híbrida em um Active Directory local que se sincronize com o Microsoft Entra ID.",
+      "Contas de usuário criadas no Microsoft Entra ID são sincronizadas automaticamente para um Active Directory local.",
+      "Ao usar um modelo híbrido, a autenticação pode ser feita pelo Microsoft Entra ID ou por outro provedor de identidade."
+    ],
+    "respostas": [
+      true,
+      false,
+      true
+    ],
+    "dominio": "Descrever os recursos do Microsoft Entra",
+    "simulado": "sc-5",
+    "explicacao": "✔️ Você pode criar uma identidade híbrida que se sincronize com o Microsoft Entra ID. ❌ Contas criadas no Microsoft Entra ID não são sincronizadas automaticamente para o Active Directory local, mas o contrário é possível. ✔️ Ao usar o modelo híbrido, a autenticação pode ser feita pelo Microsoft Entra ID ou por outro provedor de identidade.",
+    "link": "https://learn.microsoft.com/pt-br/azure/active-directory/hybrid/whatis-hybrid-identity"
   }
 ];
