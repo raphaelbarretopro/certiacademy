@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco02.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 2 de 10 — Descrever os benefícios do uso de serviços de nuvem
 // (alta disponibilidade e escalabilidade; confiabilidade e previsibilidade;
 //  segurança e governança; capacidade de gerenciamento)

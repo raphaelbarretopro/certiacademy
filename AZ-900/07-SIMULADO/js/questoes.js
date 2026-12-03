@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco07.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 7 de 10 — Descrever a identidade, o acesso e a segurança do Azure
 // (Microsoft Entra ID e Entra Domain Services; SSO, MFA, acesso sem senha;
 //  identidades externas; Acesso Condicional; RBAC; Confiança Zero;

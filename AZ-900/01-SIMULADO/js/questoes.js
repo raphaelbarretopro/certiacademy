@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco01.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 1 de 10 — Descrever a computação em nuvem
 // (definição, responsabilidade compartilhada, modelos público/privado/híbrido,
 //  modelo de consumo, modelos de preço, computação sem servidor)

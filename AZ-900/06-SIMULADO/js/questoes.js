@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco06.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 6 de 10 — Descrever os serviços do armazenamento do Azure
 // (comparação de serviços de armazenamento; níveis de armazenamento; opções de
 //  redundância; opções/tipos de conta de armazenamento; AzCopy, Storage Explorer,

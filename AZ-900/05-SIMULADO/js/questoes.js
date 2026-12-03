@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco05.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 5 de 10 — Descrever os serviços de computação e rede do Azure
 // (tipos de computação; opções de VM; recursos necessários para VMs; opções de
 //  hospedagem de aplicativos; rede virtual, sub-redes, emparelhamento, DNS,

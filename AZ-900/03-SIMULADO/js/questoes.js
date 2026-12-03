@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco03.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 3 de 10 — Descrever os tipos de serviço de nuvem
 // (IaaS, PaaS, SaaS, casos de uso apropriados para cada tipo)
 // 43 questões — distribuição balanceada conforme guia oficial de estudos AZ-900

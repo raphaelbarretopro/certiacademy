@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco09.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 9 de 10 — Descrever recursos e ferramentas para gerenciar e implantar
 // recursos do Azure (portal do Azure; Azure Cloud Shell, CLI e PowerShell;
 // Azure Arc; Infraestrutura como Código (IaC); Azure Resource Manager e

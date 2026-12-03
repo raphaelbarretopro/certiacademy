@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco04.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 4 de 10 — Descrever os principais componentes arquitetônicos do Azure
 // (regiões, pares de regiões, regiões soberanas, zonas de disponibilidade,
 //  datacenters, recursos e grupos de recursos, assinaturas, grupos de gerenciamento,

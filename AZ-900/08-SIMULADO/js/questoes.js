@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco08.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 8 de 10 — Descrever o gerenciamento de custos no Azure / Descrever os
 // recursos e as ferramentas de governança e conformidade no Azure
 // (fatores de custo; calculadora de preços; Cost Management; marcas (tags);

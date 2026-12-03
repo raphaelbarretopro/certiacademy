@@ -1,6 +1,5 @@
 // ==========================================
 // Arquivo: questoes_bloco10.js
-// Descrição: Simulado AZ-900 (fonte: CertyIQ, versão 2026) — tradução PT-BR
 // BLOCO 10 de 10 (ÚLTIMO BLOCO) — Descrever as ferramentas de monitoramento no Azure
 // (Azure Monitor, Log Analytics, Application Insights; Azure Service Health;
 //  Azure Advisor; Microsoft Sentinel/Defender for Cloud como ferramentas de
